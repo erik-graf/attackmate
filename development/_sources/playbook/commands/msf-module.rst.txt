@@ -10,7 +10,7 @@ Execute Metasploit modules via the Metasploit RPC API.
 
    To configure the connection to ``msfrpcd``, see :ref:`msf_config`.
 
-   Background mode is not supported for this commands.
+   Background mode is not supported for this command.
 
 
 Some modules (like auxiliary scanners) produce direct output:
@@ -89,7 +89,14 @@ Most exploit modules do not produce direct output but instead open a session
 
    :type: str
 
-   The following example illustrates the use of sessions and payloads:
+.. confval:: connection
+
+   Name of the MSF server connection to use, as defined in :ref:`msf_config`.
+   If omitted, the first configured connection is used.
+
+   :type: str
+
+The following example illustrates the use of sessions and payloads:
 
 .. code-block:: yaml
 
